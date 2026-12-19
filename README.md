@@ -2,7 +2,7 @@
 
 自分専用のファイル受け渡し所。最大5GBのファイルを12文字の受け取りコードで届ける、Cloudflare Workers / R2 ベースのセルフホスト型ファイル転送キットです。
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ojach/camel-box)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/OJ-app/camel-box)
 
 [MIT License](LICENSE) · [導入方法](#cloudflareにデプロイ) · [使用方法](#使用方法) · [料金と利用上の注意](#料金と利用上の注意)
 
@@ -42,7 +42,7 @@ R2 を初めて使う場合は、Cloudflare の画面で有効化や支払い情
 
 ### 3. Deploy to Cloudflareボタンを押す
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ojach/camel-box)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/OJ-app/camel-box)
 
 1. Cloudflare にログインし、GitHub アカウントを接続・承認します。
 2. デプロイ画面で、自分のGitHubに作られるリポジトリ名とWorker名を指定します（例: `camel-box`）。既存の別アプリと重複しない名前にしてください。
