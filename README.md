@@ -40,8 +40,9 @@ R2 を初めて使う場合は、Cloudflare の画面で有効化や支払い情
 
 パスワードをGitHubや受取人へ公開しないでください。見本の `REPLACE_ME` は使用できません。
 
-### 3. Deploy to Cloudflareボタンを押す
+### 3. 導入手順
 
+Deploy to Cloudflareボタンを押す↓
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/OJ-app/camel-box)
 
 1. Cloudflare にログインし、GitHub アカウントを接続・承認します。
@@ -56,9 +57,10 @@ R2 を初めて使う場合は、Cloudflare の画面で有効化や支払い情
  - Enable Preview build ：オフ
  - Protect with Cloudflare Access ：オフ
    受取人に公開するため、アプリ全体を Cloudflare Access で保護する設定はオフにします。
-7. Deploy を押し、ビルドとデプロイが成功するまで待ちます。
+6. Deploy を押し、ビルドとデプロイが成功するまで待ちます。
+7. 完了後、上部タブの `Domains` から `Worker URL` の `Production` を**オン**。このURLで公開されます。   
 
-Cloudflare の仕様では、このボタンからR2などのリソースを設定して自分のアカウントへデプロイできます。画面の項目名や表示順は変更される場合があります。Camel Boxでの初回のボタン経由デプロイ自体は未検証です。
+画面の項目名や表示順は変更される場合があります。
 
 ### 4. デプロイ完了後に確認
 
