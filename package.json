@@ -1,5 +1,5 @@
 {
-  "name": "camel-box-test",
+  "name": "camel-box",
   "version": "0.2.5",
   "private": true,
   "type": "module",
@@ -19,7 +19,7 @@
   "description": "Self-hosted private file transfer kit for Cloudflare Workers and R2.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ojach/camel-box.git"
+    "url": "git+https://github.com/OJ-app/camel-box.git"
   },
   "cloudflare": {
     "bindings": {
