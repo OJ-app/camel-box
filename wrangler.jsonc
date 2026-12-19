@@ -1,12 +1,12 @@
 {
-  "name": "camel-box-test",
+  "name": "camel-box",
   "main": "src/index.js",
   "compatibility_date": "2026-12-18",
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": false },
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true, "html_handling": "none" },
-  "r2_buckets": [{ "binding": "FILES", "bucket_name": "camel-box-files-test","preview_bucket_name": "camel-box-files-test" }],
+  "r2_buckets": [{ "binding": "FILES", "bucket_name": "camel-box-files" }],
   "durable_objects": { "bindings": [{ "name": "REGISTRY", "class_name": "Registry" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Registry"] }],
   "triggers": { "crons": ["*/15 * * * *"] }
